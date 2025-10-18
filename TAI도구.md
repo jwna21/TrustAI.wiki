@@ -3,14 +3,9 @@
 
 
 
-<img src="https://r2cdn.perplexity.ai/pplx-full-logo-primary-dark%402x.png" style="height:64px;margin-right:32px"/>
 
-# 상용도구,  오픈소스도구: Trustworthy AI 검증을 위한 속성 식별 (tai\_attributes)
-
-종류, TAI 속성별 처리하는 기능, 가격, 사용사례, 특허
-를 비교해줘
-
-다음 표는 **Trustworthy AI(신뢰할 수 있는 인공지능, TAI)** 검증을 위해 상용 및 오픈소스 도구를 속성별로 정리한 비교표이다. 속성 식별은 OECD·EU AI ACT의 핵심 TAI 속성(투명성, 공정성, 안전성, 개인정보보호, 설명가능성 등)을 기반으로 하였다.
+# **Trustworthy AI(신뢰할 수 있는 인공지능, TAI)** 검증을 위해 상용 및 오픈소스 도구를 속성별로 정리한 비교표이다. 
+속성 식별은 OECD·EU AI ACT의 핵심 TAI 속성(투명성, 공정성, 안전성, 개인정보보호, 설명가능성 등)을 기반으로 하였다.
 
 ---- 
 
