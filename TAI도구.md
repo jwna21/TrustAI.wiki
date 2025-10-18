@@ -6,5 +6,7 @@
 
 ##  [🧠 Trustworthy AI 기업 사례 요약 표](ait4)
 
+##  [항공사례](ait5)
+
 
 
