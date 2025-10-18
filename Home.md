@@ -1,8 +1,8 @@
 # [Trustworthy AI 위키](url)
 
-## [About](url)
+## [About](About)
 
-## [자료실](url) 
+## [자료실](자료실) 
 
  
 
