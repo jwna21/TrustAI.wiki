@@ -20,17 +20,17 @@
 |5| Jumio / Onfido (AI Identity Verification) | 신뢰성, 안전성        | 생체인식·위조검증·AML 법규준수 자동화           | 월 단가형 사용량 기반                   | KYC/AML 검사에 광범위 사용           | 다수 이미지처리·위변조 탐지 특허                     |
 |6| Rapacke AI Patent Research                | 투명성, 책임성        | AI 기반 특허유사도·신규성 검증               | 1회 고정요금(USD 1200~)             | AI 특허 출원 사전검증 서비스            | ‘AI Assisted Prior Art Search’ 특허      |
 
-| **오픈소스 도구**               | 주요 TAI 속성    | 설명 및 기능                                    | 사용사례                            | 라이선스            |
+| 구분| **오픈소스 도구**               | 주요 TAI 속성    | 설명 및 기능                                    | 사용사례                            | 라이선스            |
 | :------------------------ | :----------- | :----------------------------------------- | :------------------------------ | :-------------- |
-| Hugging Face Transformers | 투명성, 재현성     | 10만+ 사전학습모델 기반 NLP 평가, 모델카드(Model Card) 제공 | AI Fairness, Explainability 연구용 | Apache 2.0      |
-| LangChain                 | 설명가능성, 추적성   | LLM 체인 구성, 지식근거 연결 RAG/Memory 지원           | 대화형 감사봇, 법률문서 검증                | MIT             |
-| OpenLLM by BentoML        | 안전성, 제어가능성   | LLM 배포·옵션 관리 및 로컬 모델 운영 통제                 | 금융권 오프라인 AI 운영                  | Apache 2.0      |
-| Haystack (deepset)        | 신뢰성, 데이터 무결성 | 검색+RAG 파이프라인 검증, 데이터 기반 근거검색               | 정부 보고서 QA시스템                    | Apache 2.0      |
-| DeepSpeed (Microsoft)     | 견고성, 효율성     | 대규모 LLM 훈련 검증·분산 안정화 ZeRO기능                | BLOOM·GPT-NeoX 학습환경             | MIT             |
-| MLflow                    | 재현성, 설명가능성   | 모델실험·버전관리·성능추적                             | 전 산업권 MLOps 표준                  | Apache 2.0      |
-| DVC                       | 추적성, 검증가능성   | 데이터·모델 버전관리, 실험파이프라인 재현                    | MLOps DevOps 통합                 | Apache 2.0      |
-| KoboldAI \\& Ollama       | 보안성, 투명성     | 로컬 LLM 실행 및 CLI 제어, 외부 노출 방지               | 개인정보보호형 LLM 채팅                  | MIT             |
-| Sourcely Fact-Check AI    | 정확성, 진실성     | 실시간 사실 검증·신뢰성 점수·출처평가                      | 학계 및 언론 검증도구                    | 프리미엄 API 서브스크립션 |
+| 1| Hugging Face Transformers | 투명성, 재현성     | 10만+ 사전학습모델 기반 NLP 평가, 모델카드(Model Card) 제공 | AI Fairness, Explainability 연구용 | Apache 2.0      |
+| 2| LangChain                 | 설명가능성, 추적성   | LLM 체인 구성, 지식근거 연결 RAG/Memory 지원           | 대화형 감사봇, 법률문서 검증                | MIT             |
+| 3| OpenLLM by BentoML        | 안전성, 제어가능성   | LLM 배포·옵션 관리 및 로컬 모델 운영 통제                 | 금융권 오프라인 AI 운영                  | Apache 2.0      |
+| 4| Haystack (deepset)        | 신뢰성, 데이터 무결성 | 검색+RAG 파이프라인 검증, 데이터 기반 근거검색               | 정부 보고서 QA시스템                    | Apache 2.0      |
+| 5| DeepSpeed (Microsoft)     | 견고성, 효율성     | 대규모 LLM 훈련 검증·분산 안정화 ZeRO기능                | BLOOM·GPT-NeoX 학습환경             | MIT             |
+| 6| MLflow                    | 재현성, 설명가능성   | 모델실험·버전관리·성능추적                             | 전 산업권 MLOps 표준                  | Apache 2.0      |
+| 7| DVC                       | 추적성, 검증가능성   | 데이터·모델 버전관리, 실험파이프라인 재현                    | MLOps DevOps 통합                 | Apache 2.0      |
+| 8| KoboldAI \\& Ollama       | 보안성, 투명성     | 로컬 LLM 실행 및 CLI 제어, 외부 노출 방지               | 개인정보보호형 LLM 채팅                  | MIT             |
+| 9| Sourcely Fact-Check AI    | 정확성, 진실성     | 실시간 사실 검증·신뢰성 점수·출처평가                      | 학계 및 언론 검증도구                    | 프리미엄 API 서브스크립션 |
 
 
 ---- 
