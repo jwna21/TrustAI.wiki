@@ -6,7 +6,7 @@ TAI(Trustworthy AI) 속성 검증과 관련해 **사례연구(case study)나 설
 
 ### 1. Fraunhofer IKS – 의료용 LLM 안전성 검증 사례
 
-출처: *Can Generative AI Revolutionize Modern Healthcare?* (Fraunhofer IKS, 2024)[^1]
+출처: *Can Generative AI Revolutionize Modern Healthcare?* (Fraunhofer IKS, 2024) [^1]
 
 - **주요 속성:** 안전성(Safety), 설명가능성(Explainability)
 - **내용 요약:**
@@ -19,7 +19,7 @@ Fraunhofer IKS는 의료 진단용 LLM의 안전성 검증을 위해 **‘safety
 
 ### 2. IBM – AI Fairness & Governance Framework
 
-출처: *Trustworthy AI at Scale: IBM’s AI Safety and Governance Framework* (2025)[^2]
+출처: *Trustworthy AI at Scale: IBM’s AI Safety and Governance Framework* (2025) [^2]
 
 - **주요 속성:** 공정성(Fairness), 책임성(Accountability), 투명성(Transparency)
 - **내용 요약:**
@@ -31,7 +31,7 @@ IBM의 Watson OpenScale을 중심으로 **AI 거버넌스 룰 자동 감사 시�
 
 ### 3. TruEra – Fairness Workflow for ML Models
 
-출처: *Fair Machine Learning Models: From Concept to Reality* (TruEra, 2023)[^3]
+출처: *Fair Machine Learning Models: From Concept to Reality* (TruEra, 2023) [^3]
 
 - **주요 속성:** 공정성(Fairness), 추적성(Traceability)
 - **내용 요약:**
@@ -43,7 +43,7 @@ FairLens와의 통합 사례를 통해 비전문가가 해석 가능한 공정�
 
 ### 4. Fiddler AI – Explainability in Production
 
-출처: *Explainable AI Resources / AI Use Case Library* (2025)[^4][^5]
+출처: *Explainable AI Resources / AI Use Case Library* (2025) [^4] [^5]
 
 - **주요 속성:** 설명가능성, 견고성(Robustness)
 - **내용 요약:**
@@ -54,7 +54,7 @@ Fiddler는 신용리스크·광고추천·헬스케어 등의 실제 배포 시�
 
 ### 5. Hugging Face – Model Card Adoption Study
 
-출처: *What’s Documented in AI? Systematic Analysis of 32K Model Cards* (arXiv, 2024)[^6]
+출처: *What’s Documented in AI? Systematic Analysis of 32K Model Cards* (arXiv, 2024) [^6]
 
 - **주요 속성:** 투명성(Transparency), 재현성(Reproducibility)
 - **내용 요약:**
@@ -65,7 +65,7 @@ Fiddler는 신용리스크·광고추천·헬스케어 등의 실제 배포 시�
 
 ### 6. MLflow – AI Reproducibility in Enterprises
 
-출처: *Machine Learning Lifecycle Management with MLflow* (Infinite Lambda, 2023)[^7]
+출처: *Machine Learning Lifecycle Management with MLflow* (Infinite Lambda, 2023) [^7]
 
 - **주요 속성:** 재현성(Reproducibility), 신뢰성(Reliability)
 - **내용 요약:**
@@ -89,7 +89,7 @@ TAI 속성별로 **사례 보고서의 완성도**를 정리하면 다음과 같
 | 책임성/거버넌스 | IBM AI Governance            | IBM            | 조직 관리 체계 중심, 정책 기반     |
 
 실무적·교육적 설명이 모두 충실한 보고서를 찾는다면 **Fraunhofer IKS(의료용 LLM 안전성)**과 **IBM Governance Framework** 보고서가 대표적이다.
-<span style="display:none">[^8][^9][^10][^11][^12][^13][^14][^15][^16][^17][^18][^19][^20]</span>
+<span style="display:none">[^8] [^9] [^10] [^11] [^12] [^13] [^14] [^15] [^16] [^17] [^18] [^19] [^20]</span>
 
 <div align="center">⁂</div>
 
