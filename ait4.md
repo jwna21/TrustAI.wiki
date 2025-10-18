@@ -7,8 +7,8 @@ NVIDIA | NVIDIA Trustworthy AI  Secure AI 플랫폼 | Confidential Computing 기
 Google | AI Principles  Explainable AI 등 도구 제공 | AI 윤리 원칙 수립 후 조직화된 리뷰 체계와 도구(예: 모델카드, XAI) 운영 | - Fairness  - Transparency  - Human Oversight | 설계~배포 전 과정에서 윤리·책임 적용, 글로벌 참고 모델
 Amazon (AWS) | Responsible AI Policy  AI Usage Governance | 책임 있는 AI 사용 원칙, 고객 영향 고려, 전 생애주기 거버넌스 강조 | - Fairness  - Accountability  - Lifecycle Risk | AI 채용 필터 사례로 공정성 문제 경험 후 책임성·공공성 강조
 
- 기업명| 자료명 / 링크| 주요 적용 내용| 연계된 TAI 속성| 시사점|
--- | -- | -- | -- | --
+ 
+
  **Microsoft**    | [[Responsible AI Standard](https://www.microsoft.com/en-us/ai/responsible-ai?utm_source=chatgpt.com)](https://www.microsoft.com/en-us/ai/responsible-ai?utm_source=chatgpt.com) <br> [[Responsible AI 조직 운영](https://www.microsoft.com/insidetrack/blog/responsible-ai-why-it-matters-and-how-were-infusing-it-into-our-internal-ai-projects-at-microsoft/?utm_source=chatgpt.com)](https://www.microsoft.com/insidetrack/blog/responsible-ai-why-it-matters-and-how-were-infusing-it-into-our-internal-ai-projects-at-microsoft/?utm_source=chatgpt.com) | ORA(Office of Responsible AI), AI Council 구성, 6대 원칙 기반 검토 워크플로우 적용 | - Human Agency & Oversight <br> - Fairness <br> - Transparency <br> - Reliability & Safety | 내부 
 
  **IBM**          | [[Trustworthy AI at scale](https://newsroom.ibm.com/blog-trustworthy-ai-at-scale-ibms-ai-safety-and-governance-framework?utm_source=chatgpt.com)](https://newsroom.ibm.com/blog-trustworthy-ai-at-scale-ibms-ai-safety-and-governance-framework?utm_source=chatgpt.com) <br> [[watsonx.governance](https://www.ibm.com/docs/en/watsonx/saas?topic=cases-watsonxgovernance-use-case&utm_source=chatgpt.com)](https://www.ibm.com/docs/en/watsonx/saas?topic=cases-watsonxgovernance-use-case&utm_source=chatgpt.com)                     | AI Ethics Board 운영, watsonx.governance 기반 책임 추적 및 모델 관리            | - Accountability <br> - Reliability/Validity <br> - Data Governance                        | 도구 기반 모델
