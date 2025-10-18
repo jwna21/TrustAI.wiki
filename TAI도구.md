@@ -55,8 +55,8 @@
 ---- 
 
 이와 같이 상용도구는 규제 대응·기업책임 중심, 오픈소스도구는 기술적 속성 검증 및 투명성 확보에 강점을 가진다. 두 접근을 병행하면 TAI 검증체계(Trustworthiness Metric Framework)의 완전성을 높일 수 있다.
-<span style="display:none">[^4] [^5] [^6] [^7] [^8] [^9] [^10] [^11] [^12][^13][^14][^15][^16][^17][^18][^19]</span>
-
+<span style="display:none"> [^4] [^5] [^6] [^7] [^8] [^9] [^10] [^11] [^12] [^13] [^14] [^15] [^16] [^17] [^18] [^19]</span>
+[^1] [^2] [^3]
 <div align="center">⁂</div>
 
 [^1]:	https://www.devopsschool.com/blog/top-10-ai-identity-verification-tools-in-2025-features-pros-cons-comparison/
