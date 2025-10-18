@@ -1,5 +1,5 @@
-
- 기업명 | 자료명 / 링크 | 주요 적용 내용 | 연계된 TAI 속성 | 시사점
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-3f4bd5a1-7fff-8243-787e-d668c5ca5595"><div dir="ltr" style="margin-left:0pt;" align="left">
+기업명 | 자료명 / 링크 | 주요 적용 내용 | 연계된 TAI 속성 | 시사점
 -- | -- | -- | -- | --
 Microsoft | Responsible AI Standard Responsible AI 조직 운영 | ORA(Office of Responsible AI), AI Council 구성, 6대 원칙 기반 검토 워크플로우 적용 | - Human Agency & Oversight - Fairness - Transparency - Reliability & Safety | 내부 프로세스와 조직 정착을 통한 AI 윤리 내재화의 대표적 사례
 IBM | Trustworthy AI at scale watsonx.governance | AI Ethics Board 운영, watsonx.governance 기반 책임 추적 및 모델 관리 | - Accountability - Reliability/Validity - Data Governance | 도구 기반 모델 리스크 관리 및 조직적 책임 체계 운영의 선도 사례
