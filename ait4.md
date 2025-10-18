@@ -11,16 +11,22 @@ Amazon (AWS) | Responsible AI Policy  AI Usage Governance | 책임 있는 AI 사
 
  **Microsoft**    | 
 [[Responsible AI Standard](https://www.microsoft.com/en-us/ai/responsible-ai?utm_source=chatgpt.com)](https://www.microsoft.com/en-us/ai/responsible-ai?utm_source=chatgpt.com) <br> 
+
 [[Responsible AI 조직 운영](https://www.microsoft.com/insidetrack/blog/responsible-ai-why-it-matters-and-how-were-infusing-it-into-our-internal-ai-projects-at-microsoft/?utm_source=chatgpt.com)](https://www.microsoft.com/insidetrack/blog/responsible-ai-why-it-matters-and-how-were-infusing-it-into-our-internal-ai-projects-at-microsoft/?utm_source=chatgpt.com)
  
 
  **IBM**          | [[Trustworthy AI at scale](https://newsroom.ibm.com/blog-trustworthy-ai-at-scale-ibms-ai-safety-and-governance-framework?utm_source=chatgpt.com)](https://newsroom.ibm.com/blog-trustworthy-ai-at-scale-ibms-ai-safety-and-governance-framework?utm_source=chatgpt.com) 
+
 [[watsonx.governance](https://www.ibm.com/docs/en/watsonx/saas?topic=cases-watsonxgovernance-use-case&utm_source=chatgpt.com)](https://www.ibm.com/docs/en/watsonx/saas?topic=cases-watsonxgovernance-use-case&utm_source=chatgpt.com)                     |
 
  **Airbus**       | [[AI for aircraft safety](https://acubed.airbus.com/blog/wayfinder/certifying-ai-for-safety-critical-aircraft-systems/?utm_source=chatgpt.com)](https://acubed.airbus.com/blog/wayfinder/certifying-ai-for-safety-critical-aircraft-systems/?utm_source=chatgpt.com)                                                                                                                                                              
 
-**NVIDIA**       | [[NVIDIA Trustworthy AI](https://www.nvidia.com/en-us/trust-center/trustworthy-ai/?utm_source=chatgpt.com)](https://www.nvidia.com/en-us/trust-center/trustworthy-ai/?utm_source=chatgpt.com) <br> [[Secure AI 플랫폼](https://developer.nvidia.com/blog/announcing-nvidia-secure-ai-general-availability/?utm_source=chatgpt.com)](https://developer.nvidia.com/blog/announcing-nvidia-secure-ai-general-availability/?utm_source=chatgpt.com)                                                            
+**NVIDIA**       | [[NVIDIA Trustworthy AI](https://www.nvidia.com/en-us/trust-center/trustworthy-ai/?utm_source=chatgpt.com)](https://www.nvidia.com/en-us/trust-center/trustworthy-ai/?utm_source=chatgpt.com) <br> 
 
- **Google**       | [[AI Principles](https://ai.google/static/documents/ai-responsibility-update-published-february-2025.pdf?utm_source=chatgpt.com)](https://ai.google/static/documents/ai-responsibility-update-published-february-2025.pdf?utm_source=chatgpt.com) <br> [[Explainable AI 등 도구 제공](https://cloud.google.com/responsible-ai?utm_source=chatgpt.com)](https://cloud.google.com/responsible-ai?utm_source=chatgpt.com)                                                                         
+[[Secure AI 플랫폼](https://developer.nvidia.com/blog/announcing-nvidia-secure-ai-general-availability/?utm_source=chatgpt.com)](https://developer.nvidia.com/blog/announcing-nvidia-secure-ai-general-availability/?utm_source=chatgpt.com)                                                            
+
+ **Google**       | [[AI Principles](https://ai.google/static/documents/ai-responsibility-update-published-february-2025.pdf?utm_source=chatgpt.com)](https://ai.google/static/documents/ai-responsibility-update-published-february-2025.pdf?utm_source=chatgpt.com) <br>
+
+ [[Explainable AI 등 도구 제공](https://cloud.google.com/responsible-ai?utm_source=chatgpt.com)](https://cloud.google.com/responsible-ai?utm_source=chatgpt.com)                                                                         
 
  **Amazon (AWS)** | [[Responsible AI Policy](https://aws.amazon.com/ai/responsible-ai/policy/?utm_source=chatgpt.com)](https://aws.amazon.com/ai/responsible-ai/policy/?utm_source=chatgpt.com) <br> [[AI Usage Governance](https://www.aboutamazon.com/news/company-news/amazon-responsible-ai?utm_source=chatgpt.com)](https://www.aboutamazon.com/news/company-news/amazon-responsible-ai?utm_source=chatgpt.com)                                                                               | 
