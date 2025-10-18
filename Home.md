@@ -1,14 +1,10 @@
-Welcome to the TrustAI wiki!
+# [Trustworthy AI 위키](url)
 
-# Trustworthy AI 연구회
+## [About](url)
 
-## About
+## [자료실](url) 
 
-## 회의록
-
-## Members
-
-## 자료실
+ 
 
 ## Contacts
 
