@@ -1,21 +1,10 @@
-[<1>매거진 프라운호퍼 인지 시스템 연구소 IKS의 잡지](https://safe-intelligence.fraunhofer.de/en/)
-검색
-[기사](https://safe-intelligence.fraunhofer.de/en/articles)
-[주제](https://safe-intelligence.fraunhofer.de/en/topics)
-[작성자](https://safe-intelligence.fraunhofer.de/en/authors)
-[경력](https://safe-intelligence.fraunhofer.de/en/careers)
-[회사 소개](https://safe-intelligence.fraunhofer.de/en/fraunhofer-iks)
-[de](https://safe-intelligence.fraunhofer.de/artikel/generative-ai-revolution-fuer-gesundheitswesen)
-[en](https://safe-intelligence.fraunhofer.de/en/articles/can-generative-ai-revolutionize-modern-healthcare)
-[연락처](https://safe-intelligence.fraunhofer.de/en/contact)
-[iks.fraunhofer.de](https://www.iks.fraunhofer.de/en.html)
-[홈페이지](https://safe-intelligence.fraunhofer.de/en/)[기사](https://safe-intelligence.fraunhofer.de/en/articles)[인공 지능 - 제너레이티브 AI가 현대 의료에 혁명을 일으킬 수 있을까요?](https://safe-intelligence.fraunhofer.de/en/articles/can-generative-ai-revolutionize-modern-healthcare)
-인공 지능
+
+<1>매거진 프라운호퍼 인지 시스템 연구소 IKS의 잡지
 제너레이티브 AI가 현대 의료에 혁신을 가져올 수 있을까요?
 인공지능, 특히 대규모 언어 모델(LLM)은 많은 사람들이 과중한 업무 부담을 안고 있는 의료 시스템의 핵심 리소스로 인식하고 있습니다. 특히 AI 지원 자동화는 지식 관리 업무의 부담을 빠르게 덜어줄 수 있습니다. 이를 실현하기 위해서는 보안 및 안전 문제와 법적 요건을 고려해야 합니다. 프라운호퍼 IKS의 연구는 이 두 가지 측면에 전념하고 있습니다.
 
 Dr. Florian Geissler
-[플로리안 가이슬러](https://safe-intelligence.fraunhofer.de/en/florian-geissler)
+플로리안 가이슬러
 
 2025년 8월 21일
 
@@ -26,7 +15,7 @@ maskPflegekraft vor PC
 따라서 인공지능(AI)을 통한 자동화의 가능성에 큰 기대를 걸고 있는 것은 놀라운 일이 아닙니다. 이러한 노력은 초기에는 AI 이미지 분류에 기반한 진단과 같이 가장 복잡한 의료 업무에 집중되었지만, 보다 즉각적인 영향은 보다 단순한 지식 관리 업무의 <2>자동화에 있을 수 있습니다. 이는 자연어를 처리하고 이해하는 새롭게 부상하는 생성형 AI(genAI) 모델, 특히 대규모 언어 모델(LLM)의 인상적인 능력으로 인해 가능해졌습니다.
 
 연구: 의료 분야에서 genAI의 높은 잠재력
-맥킨지의 최근 연구에 따르면 전 세계 의료 시스템의 <1>실현되지 않은 개선 잠재력>은 약 1조 달러에 달하는 것으로 추정됩니다[3]. 이 중 상당 부분을 genAI로 해결할 수 있습니다. 어떻게? 다음 작업 중 일부만 완전히 자동화할 수 있다고 상상해 보세요[4]:
+맥킨지의 최근 연구에 따르면 전 세계 의료 시스템의 <1>실현되지 않은 개선 잠재력\>은 약 1조 달러에 달하는 것으로 추정됩니다[3]. 이 중 상당 부분을 genAI로 해결할 수 있습니다. 어떻게? 다음 작업 중 일부만 완전히 자동화할 수 있다고 상상해 보세요[4]:
 
 환자와 의료진 간의 구두(실시간) 대화를 구조화된 형식으로 기록합니다,
 흩어져 있는 문서에서 관련 환자 기록을 모두 수집하고 요약하세요,
@@ -60,27 +49,27 @@ LLM 에이전트는 사전 학습된 LLM과 기타 도구 및 도메인별 데�
 과중한 업무로 악명 높은 독일 의료 시스템과 환자들이 이러한 생산성 향상에 따른 혜택을 곧 누릴 수 있을까요? 기업과 의료진이 먼저 법적 미로를 헤쳐나가야 할 가능성이 높습니다: 최근의 EU 인공지능법과 유럽의 의료기기 규정(MDR EU)에 따라 의료 인공지능 제품은 엄격한 인증을 받아야 합니다 [13], [14]. 이 과정을 용이하게 하기 위해 프라운호퍼 IKS는 고객이 제품에 어떤 위험이 있는지, 인증을 위해 어떤 단계를 밟아야 하는지 평가하는 데 도움이 되는 지침과 도구를 개발하며, 솔루션의 일부로 LLM 기반 에이전트를 활용합니다.
 
 참조
-[1] Ipsos, "Baustelle Gesundheitssystem: Fachkräftemangel mit Abstand gröste Problem", 2021, [온라인]. 사용 가능: [https://www.ipsos.com/de-de/ba...](https://www.ipsos.com/de-de/baustelle-gesundheitssystem-fachkraftemangel-mit-abstand-grosstes-problem)
+[1] Ipsos, "Baustelle Gesundheitssystem: Fachkräftemangel mit Abstand gröste Problem", 2021, [온라인]. 사용 가능: https://www.ipsos.com/de-de/ba...
 
-[2] Deutschlandfunk, "과부하는 체계적입니다." [온라인]. 사용 가능: [https://www.deutschlandfunk.de...](https://www.deutschlandfunk.de/jenseits-des-limits-arbeiten-im-krankenhaus-100.html)
+[2] Deutschlandfunk, "과부하는 체계적입니다." [온라인]. 사용 가능: https://www.deutschlandfunk.de...
 
-[3] 맥킨지, "생성적 AI로 의료계의 가장 큰 부담 해결.". [온라인]. Available: [https://www.mckinsey.com/indus...](https://www.mckinsey.com/industries/healthcare/our-insights/tackling-healthcares-biggest-burdens-with-generative-ai)
+[3] 맥킨지, "생성적 AI로 의료계의 가장 큰 부담 해결.". [온라인]. Available: https://www.mckinsey.com/indus...
 
 [4] D. Antweiler, K. Beckh, N. Chakraborty, S. Giesselbach, K. Klug 및 S. Rüping, "Natural Language Processing in der Medizin. 백서," 프라운호퍼 IAIS, 2023, 도이: 10.24406/publica-1278.
 
-[5] McKinsey & Company, "생성적 AI의 경제적 잠재력", McKinsey Co. Reports, no. June, pp. 1-65, 2023, [온라인]. Available: [https://www.mckinsey.de/~/medi...](https://www.mckinsey.de/~/media/mckinsey/locations/europe) 및 중동/독일/뉴스/언론/2023/2023-06-14 mgi genai 보고서 23/the-economic-potential-of-generative-ai-the-next-productivity-frontier-vf.pdf
+[5] McKinsey & Company, "생성적 AI의 경제적 잠재력", McKinsey Co. Reports, no. June, pp. 1-65, 2023, [온라인]. Available: https://www.mckinsey.de/~/medi... 및 중동/독일/뉴스/언론/2023/2023-06-14 mgi genai 보고서 23/the-economic-potential-of-generative-ai-the-next-productivity-frontier-vf.pdf
 
-[6] WSJ, "2023년 기업들은 제너레이티브 AI를 어떻게 사용했을까요? 5개의 얼리 어답터를 살펴본다.", 2023. [온라인]. Available: [https://www.wsj.com/articles/h...](https://www.wsj.com/articles/how-did-companies-use-generative-ai-in-2023-heres-a-look-at-five-early-adopters-6e09c6b3)
+[6] WSJ, "2023년 기업들은 제너레이티브 AI를 어떻게 사용했을까요? 5개의 얼리 어답터를 살펴본다.", 2023. [온라인]. Available: https://www.wsj.com/articles/h...
 
-[7] Elektroniknet.de, "생성 AI는 방사선학의 다음 큰 단계입니다." [온라인]. 사용 가능: [https://www.elektroniknet.de/m...](https://www.elektroniknet.de/medizintechnik/e-health/generative-ki-ist-der-naechste-grosse-schritt-in-der-radiologie.219293.html)
+[7] Elektroniknet.de, "생성 AI는 방사선학의 다음 큰 단계입니다." [온라인]. 사용 가능: https://www.elektroniknet.de/m...
 
-[8] 에어츠테블랏, "KI-베트리베너 아르츠트브리프제너레이터: 인 세쿤덴 즈음 엔트라우스브리프", 2023, [온라인]. 사용 가능: [https://www.aerzteblatt.de/nac...](https://www.aerzteblatt.de/nachrichten/144983/KI-betriebener-Arztbriefgenerator-In-Sekunden-zum-Entlassbrief)
+[8] 에어츠테블랏, "KI-베트리베너 아르츠트브리프제너레이터: 인 세쿤덴 즈음 엔트라우스브리프", 2023, [온라인]. 사용 가능: https://www.aerzteblatt.de/nac...
 
-[9] acatech, "최고의 인재에서 핵심 플레이어로: 독일에서 제너레이티브 AI의 성공적인 사용 및 개발을 위한 전략", 2024, [온라인]. 사용 가능: [https://www.acatech.de/allgeme...](https://www.acatech.de/allgemein/zukunftsrat-ki-in-deutschland/)
+[9] acatech, "최고의 인재에서 핵심 플레이어로: 독일에서 제너레이티브 AI의 성공적인 사용 및 개발을 위한 전략", 2024, [온라인]. 사용 가능: https://www.acatech.de/allgeme...
 
-[10] "OpenAI의 엔터프라이즈 프라이버시." [온라인]. Available: [https://openai.com/enterprise-...](https://openai.com/enterprise-privacy/)
+[10] "OpenAI의 엔터프라이즈 프라이버시." [온라인]. Available: https://openai.com/enterprise-...
 
-[11] 메타, "LLama 3.1.". [온라인]. Available: [https://ai.meta.com/blog/meta-...](https://ai.meta.com/blog/meta-llama-3-1/)
+[11] 메타, "LLama 3.1.". [온라인]. Available: https://ai.meta.com/blog/meta-...
 
 [12] F. 가이슬러, K. 로셔, M. 트랩, "인간-AI 안전 코드설계를 위한 개념 안내 LLM 에이전트", Proc. AAAI Symp. Ser., 3권, 1 호, 100-104쪽, 2024, 도이: 10.1609/aaaiss.v3i1.31188.
 
@@ -93,40 +82,13 @@ LLM 에이전트는 사전 학습된 LLM과 기타 도구 및 도메인별 데�
 작성자
 
 Dr. Florian Geissler
-[플로리안 가이슬러](https://safe-intelligence.fraunhofer.de/en/florian-geissler)
+플로리안 가이슬러
 주제
 
 Artificial intelligence & Machine learning / Fraunhofer IKS
-[의료 분야에서의 AI](https://safe-intelligence.fraunhofer.de/en/ai-in-medicine)
+의료 분야에서의 AI
 공유
 
-    
 다음 읽기
-
 마리오 트랩과 플로리안 가이슬러의 인터뷰
 "GPT의 강점과 기존 안전 도구의 강점을 결합했습니다."
-Hans thomas hengl
-Hans-Thomas Hengl
-Artificial intelligence / Fraunhofer IKS
-Artificial intelligence
-Fraunhofer IKS – Institut für kognitive Systeme
-We look for new talents
-Work with bright minds. Apply now!
-[Open positions](https://safe-intelligence.fraunhofer.de/en/careers)
-Fraunhofer IKS
-[Contact](https://safe-intelligence.fraunhofer.de/en/contact)
-[About us](https://safe-intelligence.fraunhofer.de/en/fraunhofer-iks)
-[iks.fraunhofer.de](https://www.iks.fraunhofer.de/en.html)
-[Career](https://safe-intelligence.fraunhofer.de/en/careers)
-[Imprint](https://safe-intelligence.fraunhofer.de/en/imprint)
-[Data Protection](https://safe-intelligence.fraunhofer.de/en/privacy-policy)
-Channels
-[LinkedIn](https://www.linkedin.com/company/fraunhofer-iks/)
-[Bluesky](https://bsky.app/profile/fraunhoferiks.bsky.social)
-[YouTube](https://www.youtube.com/channel/UCBE9OOjdB5V4BIh8plWU6NQ)
-[Facebook](https://www.facebook.com/FraunhoferIKS/)
-[Xing](https://www.xing.com/companies/fraunhoferiks)
-Blog
-[Articles](https://safe-intelligence.fraunhofer.de/en/articles)
-[Authors](https://safe-intelligence.fraunhofer.de/en/authors)
-[Topics](https://safe-intelligence.fraunhofer.de/en/topics)
