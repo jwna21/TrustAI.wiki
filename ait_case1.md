@@ -86,3 +86,6 @@ Artificial intelligence & Machine learning / Fraunhofer IKS
 다음 읽기
 마리오 트랩과 플로리안 가이슬러의 인터뷰
 "GPT의 강점과 기존 안전 도구의 강점을 결합했습니다."
+
+[TAI자료실](https://github.com/jwna21/TrustAI/wiki/%EC%9E%90%EB%A3%8C%EC%8B%A4)
+
