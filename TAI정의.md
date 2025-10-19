@@ -6,3 +6,5 @@
 
 ## [TAI정의4](TAI정의4)
 
+---
+[TAI home](https://github.com/jwna21/TrustAI/wiki)
