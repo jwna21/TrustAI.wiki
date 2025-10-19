@@ -1,3 +1,5 @@
+[TAI자료실](https://github.com/jwna21/TrustAI/wiki/%EC%9E%90%EB%A3%8C%EC%8B%A4)
+
 # TAI 속성별 상용·오픈소스 검증도구 에서 사례연구 보고서 또는 설명이 잘 되어 있는게 뭔지 찾아줘
 
 TAI(Trustworthy AI) 속성 검증과 관련해 **사례연구(case study)나 설명이 깊이 있는 공식 보고서**로 평가되는 주요 자료는 다음과 같다. Fraunhofer·IBM·TruEra·Fiddler·Hugging Face·MLflow가 대표적이다.
