@@ -1,6 +1,6 @@
 # EASA와 FAA의 AI 인증 지침 및 파일럿 프로젝트 분석
 
-## EASA (European Union Aviation Safety Agency) AI 인증 프로그램
+## 1. EASA (European Union Aviation Safety Agency) AI 인증 프로그램
 
 ### 1. EASA AI Roadmap 및 Trustworthiness Framework
 
@@ -195,7 +195,7 @@ EASA는 인간 감독 수준에 따라 AI 애플리케이션을 3개 레벨로 �
 
 ----
 
-## FAA (Federal Aviation Administration) AI 인증 프로그램
+## 2. FAA (Federal Aviation Administration) AI 인증 프로그램
 
 ### 1. FAA AI Safety Assurance Roadmap
 
@@ -406,10 +406,10 @@ FAA는 EASA와 달리 **공개적으로 명명된 파일럿 프로젝트나 특�
 
 ---- 
 
-## EASA와 FAA 비교 분석
+## 3. EASA와 FAA 비교 분석
 
-| 측면           | EASA                                          | FAA                                      |
-| :----------- | :-------------------------------------------- | :--------------------------------------- |
+| 측면           | EASA                    | FAA                     |
+| :----------- | :------------------- ---- | :--------------------- |
 | **접근방식**     | 연구 중심, 공개 협력 프로젝트                             | 산업 중심, 프로젝트별 비공개 협력                      |
 | **주요 프레임워크** | AI Trustworthiness (EU TAI 7 Requirements 기반) | Safety Assurance (기존 항공 안전 규제 기반)        |
 | **AI 분류**    | Level 1/2/3 (인간 감독 수준)                        | Learned AI vs. Learning AI (학습 방식)       |
@@ -433,7 +433,7 @@ FAA는 EASA와 달리 **공개적으로 명명된 파일럿 프로젝트나 특�
 
 ---- 
 
-## 결론 및 시사점
+## 4. 결론 및 시사점
 
 ### EASA의 강점
 
