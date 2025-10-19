@@ -1,6 +1,7 @@
-# 제너레이티브 AI가 현대 의료에 혁신을 가져올 수 있을까요? [원본](https://safe-intelligence.fraunhofer.de/en/articles/can-generative-ai-revolutionize-modern-healthcare)
+# 제너레이티브 AI가 현대 의료에 혁신을 가져올 수 있을까요? 
 
 **인공지능, 특히 대규모 언어 모델(LLM)은 많은 사람들이 과중한 업무 부담을 안고 있는 의료 시스템의 핵심 리소스로 인식하고 있습니다. 특히 AI 지원 자동화는 지식 관리 업무의 부담을 빠르게 덜어줄 수 있습니다. 이를 실현하기 위해서는 보안 및 안전 문제와 법적 요건을 고려해야 합니다. 프라운호퍼 IKS의 연구는 이 두 가지 측면에 전념하고 있습니다.**
+[원본](https://safe-intelligence.fraunhofer.de/en/articles/can-generative-ai-revolutionize-modern-healthcare)
 
 Dr. Florian Geissler 플로리안 가이슬러 2025년 8월 21일
 
