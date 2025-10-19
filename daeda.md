@@ -30,4 +30,21 @@ Data-driven ML/NN(신경망) 기반 시스템임에도 불구하고, 항공전�
 ⑥ 사회·환경적 복지 (Societal & environmental well-being)|항공안전 향상을 통한 공공이익 측면을 강조함 (“조종사의 부담 감소, 비협조 트래픽 탐지”)[ Aviation International News](https://www.ainonline.com/aviation-news/general-aviation/2025-06-03/situational-intelligence-certifiable-ai-empowering-pilots?utm_source=chatgpt.com)|환경지표(배출/소음) 등은 공개적 자료 없음
 ⑦ 책임성 (Accountability)|인증 준비 프로세스에서 규제기관과 단계적 협업 + 문서화 강조됨 (“SOI audits”, “공인 절차 준비”)[ Daedalean](https://www.daedalean.ai/certification/ailumina-vista?utm_source=chatgpt.com)|내부 책임구조나 투명한 내부 거버넌스에 관한 세부는 공개되지 않음
 
+시사점 및 제언
+Daedalean은 항공전자 AI 응용 분야에서 실질적 인증 흐름을 추진 중인 대표적 사례로, “AI 기반 항공전자 기능을 인증 가능한 형태로 만들겠다”는 전략을 분명히 제시하고 있습니다.
+
+다만, 7대 TAI 요구사항 전부에 대해 공개된 증거나 세부절차가 완비된 상태는 아니며, 특히 공정성(Fairness), 환경 복지(Well-being), 프라이버시(Data Governance) 측면에서는 정보가 상대적으로 부족합니다.
+
+연구·표준화 관점에서 보면, Daedalean이 활용한 “데이터 품질/훈련-추론환경 연속성/문서화된 설계보증체계” 등의 접근은 우리 연구 분야에서도 매우 참고가 됩니다.
+
+
+따라서 본교의 신인성·신뢰성 연구에서는 다음을 고려하는 것이 좋습니다:
+
+Daedalean의 인증 준비체계(예: SOI audit 단계, ML-NN 설계보증 문서) 자료 수집 및 분석
+
+7대 TAI 요구사항 중 미공개 영역(예: 공정성, 환경)과 Daedalean이 갖는 갭을 정리하고, 이에 대한 보완방법 제안
+
+우리 연구가 제안하는 **디지털 트윈 기반 신인성 보증체계(DT-DAF)**와 Daedalean의 실제 흐름을 비교하여 실무 적용 가능성 및 차별점 도출
+
+
 
