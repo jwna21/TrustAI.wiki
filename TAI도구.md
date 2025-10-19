@@ -1,3 +1,5 @@
+[TAI도구](https://github.com/jwna21/TrustAI/wiki/%EC%9E%90%EB%A3%8C%EC%8B%A4)
+
 ##  [Trustworthy AI  검증도구1](ait1)
 
 ##  [Trustworthy AI  검증도구2](ait2)
