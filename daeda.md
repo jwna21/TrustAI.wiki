@@ -141,6 +141,10 @@ Daedalean의 인증 준비체계(예: SOI audit 단계, ML-NN 설계보증 문�
 [7]: https://skybrary.aero/bookshelf/concepts-design-assurance-neural-networks-codann-ii-public-extract?utm_source=chatgpt.com "Concepts of Design Assurance for Neural Networks (CoDANN) II ..."
 [8]: https://www.aviationtoday.com/2021/05/24/second-easa-joint-report-explains-key-elements-w-development-model-machine-learning-avionics-software/?utm_source=chatgpt.com "Second EASA Joint Report Explains Key Elements of W ..."
 
+---
+[TAI home](https://github.com/jwna21/TrustAI/wiki)
+[TAI 자료실](https://github.com/jwna21/TrustAI/wiki/%EC%9E%90%EB%A3%8C%EC%8B%A4)
+[TAI 보고서](https://github.com/jwna21/TrustAI/wiki/TAI%EB%B3%B4%EA%B3%A0%EC%84%9C)
 
 
 
