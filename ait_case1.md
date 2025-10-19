@@ -88,4 +88,4 @@ Artificial intelligence & Machine learning / Fraunhofer IKS
 "GPT의 강점과 기존 안전 도구의 강점을 결합했습니다."
 
 [TAI자료실](https://github.com/jwna21/TrustAI/wiki/%EC%9E%90%EB%A3%8C%EC%8B%A4)
-
+[TAI도구](https://github.com/jwna21/TrustAI/wiki/TAI%EB%8F%84%EA%B5%AC)
