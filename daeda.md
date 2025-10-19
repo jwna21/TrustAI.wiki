@@ -22,11 +22,11 @@ Data-driven ML/NN(신경망) 기반 시스템임에도 불구하고, 항공전�
 
  요구사항 | Daedalean의 대응 요소 | 비고
 -- | -- | --
-① 인간 주체성·감독성 (Human agency & oversight)|
-조종사/운항자 보조형 AI로 설계됨 (“상황인식 → 조종사 결단 보조”)[ Daedalean+1](https://www.daedalean.ai/tpost/8g1nlh6om1-high-performance-low-swap-and-certifiabl?utm_source=chatgpt.com)|
+① 인간 주체성·감독성 (Human agency & oversight) |
+조종사/운항자 보조형 AI로 설계됨 (“상황인식 → 조종사 결단 보조”)[ Daedalean+1](https://www.daedalean.ai/tpost/8g1nlh6om1-high-performance-low-swap-and-certifiabl?utm_source=chatgpt.com) |
 완전 자동화가 아니라 인간-AI 팀(HAT) 형태임
-② 기술적 견고성·안전성 (Technical robustness & safety)|
-ML/NN 기능이 안전중요 시스템 맥락에서 검증되도록 설계됨. 문서화된 개발·검증 절차 존재[ Daedalean+1](https://www.daedalean.ai/tpost/h9t6it5yj1-behind-the-scenes-ensuring-safety-and-ce?utm_source=chatgpt.com)|
+② 기술적 견고성·안전성 (Technical robustness & safety) |
+ML/NN 기능이 안전중요 시스템 맥락에서 검증되도록 설계됨. 문서화된 개발·검증 절차 존재[ Daedalean+1](https://www.daedalean.ai/tpost/h9t6it5yj1-behind-the-scenes-ensuring-safety-and-ce?utm_source=chatgpt.com) |
 아직 최종 인증완료 단계는 아님
 ③ 프라이버시·데이터 거버넌스 (Privacy & data governance)|
 명시된 내용은 제한적이나, 데이터 품질·훈련데이터 구조·검증데이터 분리 등 언급됨[ Daedalean](https://www.daedalean.ai/certification/approach?utm_source=chatgpt.com)|
