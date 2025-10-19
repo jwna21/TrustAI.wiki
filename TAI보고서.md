@@ -1,6 +1,6 @@
 [보고서1](보고서1)
 
-[링크1](링크1)
+### [ 2024 신뢰할 수 있는 인공지능 개발 안내서 4종](https://www.tta.or.kr/tta/selectBbsNttView.do?key=74&bbsNo=105&nttNo=13315)
 
 
 ---
