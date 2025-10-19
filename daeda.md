@@ -20,6 +20,31 @@ Data-driven ML/NN(신경망) 기반 시스템임에도 불구하고, 항공전�
 ## 7대 TAI 요구사항 대비 Daedalean의 추진 현황
 아래는 EU에서 제시한 7대 Trustworthy AI 요구사항을 기준으로, Daedalean이 공개한 정보에서 확인 가능한 대응 요소를 정리한 것입니다.
 
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-0bdb5e21-7fff-fb02-c727-d1526ab91a93"><div dir="ltr" style="margin-left:0pt;" align="left">
+요구사항 | Daedalean의 대응 요소 | 비고
+-- | -- | --
+① 인간 주체성·감독성 (Human agency & oversight) | 조종사/운항자 보조형 AI로 설계됨 (“상황인식 → 조종사 결단 보조”) Daedalean+1 | 완전 자동화가 아니라 인간-AI 팀(HAT) 형태임
+② 기술적 견고성·안전성 (Technical robustness & safety) | ML/NN 기능이 안전중요 시스템 맥락에서 검증되도록 설계됨. 문서화된 개발·검증 절차 존재 Daedalean+1 | 아직 최종 인증완료 단계는 아님
+③ 프라이버시·데이터 거버넌스 (Privacy & data governance) | 명시된 내용은 제한적이나, 데이터 품질·훈련데이터 구조·검증데이터 분리 등 언급됨 Daedalean | 개인정보/데이터 거버넌스 측면에 대한 공개된 자료는 적음
+④ 투명성 (Transparency) | 문서화된 개발·검증 프로세스를 강조하고 있으며, 규제기관과의 협업 내역 공개됨 Daedalean | 설명가능성(XAI) 기능에 대한 세부 공개는 제한적
+
+</div></b>요구사항
+Daedalean의 대응 요소
+비고
+① 인간 주체성·감독성 (Human agency & oversight)
+조종사/운항자 보조형 AI로 설계됨 (“상황인식 → 조종사 결단 보조”)[ Daedalean+1](https://www.daedalean.ai/tpost/8g1nlh6om1-high-performance-low-swap-and-certifiabl?utm_source=chatgpt.com)
+완전 자동화가 아니라 인간-AI 팀(HAT) 형태임
+② 기술적 견고성·안전성 (Technical robustness & safety)
+ML/NN 기능이 안전중요 시스템 맥락에서 검증되도록 설계됨. 문서화된 개발·검증 절차 존재[ Daedalean+1](https://www.daedalean.ai/tpost/h9t6it5yj1-behind-the-scenes-ensuring-safety-and-ce?utm_source=chatgpt.com)
+아직 최종 인증완료 단계는 아님
+③ 프라이버시·데이터 거버넌스 (Privacy & data governance)
+명시된 내용은 제한적이나, 데이터 품질·훈련데이터 구조·검증데이터 분리 등 언급됨[ Daedalean](https://www.daedalean.ai/certification/approach?utm_source=chatgpt.com)
+개인정보/데이터 거버넌스 측면에 대한 공개된 자료는 적음
+④ 투명성 (Transparency)
+문서화된 개발·검증 프로세스를 강조하고 있으며, 규제기관과의 협업 내역 공개됨[ Daedalean](https://www.daedalean.ai/certification/ailumina-vista?utm_source=chatgpt.com)
+설명가능성(XAI) 기능에 대한 세부 공개는 제한적
+
+
  요구사항 | Daedalean의 대응 요소 | 비고
 -- | -- | --
 ① 인간 주체성·감독성 (Human agency & oversight) |
