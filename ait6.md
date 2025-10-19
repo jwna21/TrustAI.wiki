@@ -6,7 +6,7 @@ TAI(Trustworthy AI) 속성 검증과 관련해 **사례연구(case study)나 설
 
 ---- 
 
-### 1. Fraunhofer IKS – 의료용 LLM 안전성 검증 사례
+### 1. [Fraunhofer IKS – 의료용 LLM 안전성 검증 사례](ait_case1)
 
 출처: *Can Generative AI Revolutionize Modern Healthcare?* (Fraunhofer IKS, 2024) [^1]
 
@@ -19,7 +19,7 @@ Fraunhofer IKS는 의료 진단용 LLM의 안전성 검증을 위해 **‘safety
 
 ---- 
 
-### 2. IBM – AI Fairness & Governance Framework
+### 2. IBM – AI Fairness & Governance Framework [text](ait_case2)
 
 출처: *Trustworthy AI at Scale: IBM’s AI Safety and Governance Framework* (2025) [^2]
 
@@ -31,7 +31,7 @@ IBM의 Watson OpenScale을 중심으로 **AI 거버넌스 룰 자동 감사 시�
 
 ---- 
 
-### 3. TruEra – Fairness Workflow for ML Models
+### 3. TruEra – Fairness Workflow for ML Models [text](ait_case3)
 
 출처: *Fair Machine Learning Models: From Concept to Reality* (TruEra, 2023) [^3]
 
@@ -43,7 +43,7 @@ FairLens와의 통합 사례를 통해 비전문가가 해석 가능한 공정�
 
 ---- 
 
-### 4. Fiddler AI – Explainability in Production
+### 4. Fiddler AI – Explainability in Production [text](ait_case5)
 
 출처: *Explainable AI Resources / AI Use Case Library* (2025) [^4] [^5]
 
@@ -54,7 +54,7 @@ Fiddler는 신용리스크·광고추천·헬스케어 등의 실제 배포 시�
 
 ---- 
 
-### 5. Hugging Face – Model Card Adoption Study
+### 5. Hugging Face – Model Card Adoption Study [text](ait_case6)
 
 출처: *What’s Documented in AI? Systematic Analysis of 32K Model Cards* (arXiv, 2024) [^6]
 
@@ -65,7 +65,7 @@ Fiddler는 신용리스크·광고추천·헬스케어 등의 실제 배포 시�
 
 ---- 
 
-### 6. MLflow – AI Reproducibility in Enterprises
+### 6. MLflow – AI Reproducibility in Enterprises [text](ait_case7)
 
 출처: *Machine Learning Lifecycle Management with MLflow* (Infinite Lambda, 2023) [^7]
 
