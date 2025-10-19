@@ -5,7 +5,7 @@
 
 * [TTA AI신뢰성센터](https://aitrustops.or.kr/web/main.do)
 
-* [FAA, 항공 분야 AI 로드맵 발표](https://www.globalair.com/articles/faa-issues-roadmap-for-ai-in-aviation?id=7829&utm_source=chatgpt.com)
+* [FAA, 항공 분야 AI 로드맵 발표](https://www.globalair.com/articles/faa-issues-roadmap-for-ai-in-aviation?id=7829&utm_source=chatgpt.com) [본문](FAA_Ai_new1)
 
 *[text](url)
  
