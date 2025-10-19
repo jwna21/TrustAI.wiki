@@ -4,9 +4,9 @@
 
 ### [✅ 존재하는 인증 혹은 인증‑준비 제도](표준3)
 
-###[ISO 표준](표준4)
+### [ISO 표준](표준4)
 
-###[text](표준5)
+### [text](표준5)
 
 ---
 [TAI home](https://github.com/jwna21/TrustAI/wiki)
