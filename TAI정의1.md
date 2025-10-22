@@ -1,13 +1,14 @@
-# **AI 신뢰할 수 있는 보증**
+# **TAI 속성 **
 
 표준, 안전 속성 및 사례 연구
 
 이 보고서는 AI 안전성과 신뢰성의 핵심 속성을 종합하여 공식적인 정의를 제공하고, 그 중요성을 설명하며, 실제 사례 연구를 통해 각각을 설명합니다. 이 분석은 AI 보증에 대한 포괄적인 개요를 제공하기 위해 성공적인 적용 사례와 주목할 만한 실패 사례 모두에 대한 확립된 프레임워크와 문서화된 사례를 바탕으로 합니다.  
-[책임성 및 투명성](https://flo.host/dGBREUh/#accountability)
-[공정성](https://flo.host/dGBREUh/#fairness)
-[개인 정보 보호](https://flo.host/dGBREUh/#privacy)
-[설명 가능성](https://flo.host/dGBREUh/#explainability)
-[사회적 웰빙](https://flo.host/dGBREUh/#wellbeing)
+
+[책임성 및 투명성](https://flo.host/dGBREUh/#accountability) 
+[공정성 및 차별 금지](https://flo.host/dGBREUh/#fairness) 
+[개인 정보 보호](https://flo.host/dGBREUh/#privacy) 
+[설명 가능성](https://flo.host/dGBREUh/#explainability) 
+[사회적 웰빙](https://flo.host/dGBREUh/#wellbeing) 
 
 ## **책임성 및 투명성**
 
