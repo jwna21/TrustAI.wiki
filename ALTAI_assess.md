@@ -4,30 +4,30 @@ Table of Contents
  
 Introduction	3   
 How to use this Assessment List for Trustworthy AI (ALTAI)	4   
-REQUIREMENT #1 Human Agency and Oversight	7   
+**REQUIREMENT #1 Human Agency and Oversight	7   **
 Human Agency and Autonomy	7   
 Human Oversight	8   
-REQUIREMENT #2 Technical Robustness and Safety	9   
+**REQUIREMENT #2 Technical Robustness and Safety	9   **
 Resilience to Attack and Security	9   
 General Safety	9   
 Accuracy	10   
 Reliability, Fall-back plans and Reproducibility	10   
-REQUIREMENT #3 Privacy and Data Governance	12   
+**REQUIREMENT #3 Privacy and Data Governance	12   **
 Privacy	12   
 Data Governance	12   
-REQUIREMENT #4 Transparency	14   
+**REQUIREMENT #4 Transparency	14   **
 Traceability	14   
 Explainability	14   
 Communication	15   
-REQUIREMENT #5 Diversity, Non-discrimination and Fairness	15   
+**REQUIREMENT #5 Diversity, Non-discrimination and Fairness	15   **
 Avoidance of Unfair Bias	16   
 Accessibility and Universal Design	17   
 Stakeholder Participation	18   
-REQUIREMENT #6 Societal and Environmental Well-being	18   
+**REQUIREMENT #6 Societal and Environmental Well-being	18   **
 Environmental Well-being	19   
 Impact on Work and Skills	19   
 Impact on Society at Large or Democracy	20   
-REQUIREMENT #7 Accountability	21   
+**REQUIREMENT #7 Accountability	21   **
 Auditability	21   
 Risk Management	21   
 Glossary	23   
