@@ -1,34 +1,37 @@
 Table of Contents 
  
-Introduction	3 
-How to use this Assessment List for Trustworthy AI (ALTAI)	4 
-REQUIREMENT #1 Human Agency and Oversight	7 
-Human Agency and Autonomy	7 
-Human Oversight	8 
-REQUIREMENT #2 Technical Robustness and Safety	9 
-Resilience to Attack and Security	9 
-General Safety	9 
-Accuracy	10 
-Reliability, Fall-back plans and Reproducibility	10 
-REQUIREMENT #3 Privacy and Data Governance	12 
-Privacy	12 
-Data Governance	12 
-REQUIREMENT #4 Transparency	14 
-Traceability	14 
-Explainability	14 
-Communication	15 
-REQUIREMENT #5 Diversity, Non-discrimination and Fairness	15 
-Avoidance of Unfair Bias	16 
-Accessibility and Universal Design	17 
-Stakeholder Participation	18 
-REQUIREMENT #6 Societal and Environmental Well-being	18 
-Environmental Well-being	19 
-Impact on Work and Skills	19 
-Impact on Society at large or Democracy	20 
-REQUIREMENT #7 Accountability	21 
-Auditability	21 
-Risk Management	21 
-Glossary	23 
+Table of Contents   
+ 
+Introduction	3   
+How to use this Assessment List for Trustworthy AI (ALTAI)	4   
+REQUIREMENT #1 Human Agency and Oversight	7   
+Human Agency and Autonomy	7   
+Human Oversight	8   
+REQUIREMENT #2 Technical Robustness and Safety	9   
+Resilience to Attack and Security	9   
+General Safety	9   
+Accuracy	10   
+Reliability, Fall-back plans and Reproducibility	10   
+REQUIREMENT #3 Privacy and Data Governance	12   
+Privacy	12   
+Data Governance	12   
+REQUIREMENT #4 Transparency	14   
+Traceability	14   
+Explainability	14   
+Communication	15   
+REQUIREMENT #5 Diversity, Non-discrimination and Fairness	15   
+Avoidance of Unfair Bias	16   
+Accessibility and Universal Design	17   
+Stakeholder Participation	18   
+REQUIREMENT #6 Societal and Environmental Well-being	18   
+Environmental Well-being	19   
+Impact on Work and Skills	19   
+Impact on Society at Large or Democracy	20   
+REQUIREMENT #7 Accountability	21   
+Auditability	21   
+Risk Management	21   
+Glossary	23   
+  
 
 
 This document was written by the High-Level Expert Group on AI (AI HLEG). It is the third deliverable of the AI HLEG and follows the publication of the group's deliverable of the Ethics Guidelines for Trustworthy AI, published on the 8th of April 2019. The members of the AI HLEG named in this document have contributed to the formulation of the content throughout the running of their mandate. The work was informed by the piloting phase of the original assessment list contained in the Ethics Guidelines for Trustworthy AI, conducted by the European Commission from the 26th of June 2019 to the 1st of December 2019. They support the broad direction of the Assessment List for Trustworthy AI put forward in this document, although they do not necessarily agree with every single statement therein.  
