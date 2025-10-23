@@ -7,7 +7,7 @@
 
 * [FAA, 항공 분야 AI 로드맵 발표](https://www.globalair.com/articles/faa-issues-roadmap-for-ai-in-aviation?id=7829&utm_source=chatgpt.com) [본문](FAA_Ai_new1)
 
-* [ASSESSMENT LIST FOR TRUSTWORTHY AI (ALTAI)for self assessment](https://digital-strategy.ec.europa.eu/en/library/assessment-list-trustworthy-artificial-intelligence-altai-self-assessment)
+* [ASSESSMENT LIST FOR TRUSTWORTHY AI (ALTAI)for self assessment](ALTAI_assess) [출처](https://digital-strategy.ec.europa.eu/en/library/assessment-list-trustworthy-artificial-intelligence-altai-self-assessment)
  
 * [text](url)
  
