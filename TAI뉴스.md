@@ -9,7 +9,7 @@
 
 * [ASSESSMENT LIST FOR TRUSTWORTHY AI (ALTAI)for self assessment](ALTAI_assess) [ALTAI 평가목록](ALTAI_access_ko) [출처](https://digital-strategy.ec.europa.eu/en/library/assessment-list-trustworthy-artificial-intelligence-altai-self-assessment)
  
-* [text](url)
+* [시스템 및 안전](https://www.aid-innovation.de/service/system-safety-en/)
  
 * [text](url)
  
