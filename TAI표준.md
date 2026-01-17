@@ -6,7 +6,7 @@
 
 ### [✅ ISO AI](표준4)
 
-### [text](표준5)
+### [ISO 활용](표준5)
 
 ---
 [TAI home](https://github.com/jwna21/TrustAI/wiki)
