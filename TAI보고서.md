@@ -2,7 +2,7 @@
 
 ### [ 2024 신뢰할 수 있는 인공지능 개발 안내서 4종](https://ai.kisdi.re.kr/aieth/main/contents.do?menuNo=400041)
 
-### [MLEAP-EASA project](mleap)
+### [MLEAP-EASA project (todo)](mleap)
 
 ### [Daedalean-EASA project](daeda)
 
